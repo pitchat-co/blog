@@ -40,7 +40,7 @@ Pitchat 堅持「流程透明」的設計哲學。我們不僅提供公開的抽
 
 > 延伸閱讀：[Pitchat 如何透過透明流程，為品牌建立信任]({{< ref "/posts/how-pitchat-makes-lottery-transparent" >}})
 
-> 延伸閱讀：同時經營其他平台？可以參考 [IG 留言抽獎工具推薦]({{< ref "/posts/instagram-giveaway-tool" >}})、[YouTube 留言抽獎教學]({{< ref "/posts/youtube-giveaway-tool" >}})。
+> 延伸閱讀：同時經營其他平台？可以參考 [免費 IG 抽獎工具怎麼選]({{< ref "/posts/instagram-giveaway-tool" >}})、[YouTube 留言抽獎教學]({{< ref "/posts/youtube-giveaway-tool" >}})。
 
 ---
 

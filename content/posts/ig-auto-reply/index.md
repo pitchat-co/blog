@@ -96,7 +96,7 @@ KOL 在合作貼文設定關鍵字觸發，自動私訊發送專屬折扣碼與�
 
 ---
 
-> 延伸閱讀：Threads 也能設定關鍵字自動回覆，請參考 [Threads（脆）關鍵字自動回覆教學]({{< ref "/posts/threads-keywords-auto-reply" >}})；如果活動是留言抽獎，可以參考 [IG 留言抽獎工具推薦]({{< ref "/posts/instagram-giveaway-tool" >}})。想找生活中實用的聊天機器人，可以看 [LINE 機器人推薦]({{< ref "/posts/line-bots-recommendation" >}})。
+> 延伸閱讀：Threads 也能設定關鍵字自動回覆，請參考 [Threads（脆）關鍵字自動回覆教學]({{< ref "/posts/threads-keywords-auto-reply" >}})；如果活動是留言抽獎，可以參考 [免費 IG 抽獎工具怎麼選]({{< ref "/posts/instagram-giveaway-tool" >}})。想找生活中實用的聊天機器人，可以看 [LINE 機器人推薦]({{< ref "/posts/line-bots-recommendation" >}})。
 
 ## 方案與費用
 

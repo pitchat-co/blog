@@ -340,4 +340,4 @@ Pitchat 提供包含 **[Instagram 抽獎](https://pitchat.co/app/instagram?r=blo
 
 想要輕鬆舉辦[成功的抽獎活動]({{< ref "/posts/threads-marketing-lottery-tips" >}})，立即前往 [Pitchat 官網](https://pitchat.co/app?r=blog)，讓你的抽獎活動更有效率！
 
-> 延伸閱讀：[IG 留言抽獎工具推薦]({{< ref "/posts/instagram-giveaway-tool" >}})、[免費線上抽獎系統指南]({{< ref "/posts/free-online-lottery-system-guide" >}})、[轉盤抽獎教學]({{< ref "/posts/spin-wheel-random-picker-guide" >}})。
+> 延伸閱讀：[免費 IG 抽獎工具怎麼選]({{< ref "/posts/instagram-giveaway-tool" >}})、[免費線上抽獎系統指南]({{< ref "/posts/free-online-lottery-system-guide" >}})、[轉盤抽獎教學]({{< ref "/posts/spin-wheel-random-picker-guide" >}})。

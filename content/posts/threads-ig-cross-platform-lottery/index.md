@@ -1,7 +1,8 @@
 +++
-title = '2026 抽獎幫手 脆+IG 跨平台抽獎一次設定，通通搞定！'
+title = '脆＋IG 跨平台抽獎教學：Threads 和 Instagram 留言合併一次抽'
 description = 'Threads 和 Instagram 都有粉絲，抽獎要選哪個平台？本文介紹脆＋IG 跨平台抽獎：一次選取兩個平台的貼文、自動合併留言並套用相同的篩選條件，附完整的設定步驟教學。'
 date = 2026-01-05T10:46:07+08:00
+lastmod = 2026-12-21T14:15:00+08:00
 draft = false
 categories = ["抽獎工具"]
 aliases = ["/tags/跨平台抽獎/", "/tags/跨平台抽獎/page/1/", "/tags/脆+ig/", "/tags/脆+ig/page/1/"]
@@ -9,7 +10,9 @@ tags = ["Threads", "Instagram"]
 cover = { image = "cover.jpg", alt = "插圖：Threads 與 Instagram 圖示分別連到中間的抽獎轉盤，示意跨平台合併抽獎" }
 +++
 
-你是否曾經在舉辦抽獎活動時煩惱：「Threads 跟 Instagram 都有粉絲，到底要選哪個平台辦活動？」現在，這個問題有解了！Pitchat 推出業界首創的「**脆+ig 跨平台一次抽獎**」功能，讓你同時從 Threads 和 Instagram 兩個平台的貼文中抽出幸運兒，不用再二擇一！
+你是否曾經在舉辦抽獎活動時煩惱：「Threads 跟 Instagram 都有粉絲，到底要選哪個平台辦活動？」Pitchat 的「**脆+IG 跨平台抽獎**」可以同時從 Threads 和 Instagram 兩個平台的貼文中抽出得獎者，不用二選一。
+
+> 只在一個平台辦抽獎？只辦 IG 抽獎，可以看[免費 IG 抽獎神器怎麼選]({{< ref "/posts/instagram-giveaway-tool" >}})，或直接看 [Pitchat IG 抽獎工具介紹頁](https://pitchat.co/instagram-luckydraw)；只辦 Threads 抽獎，請看 [Threads 留言抽獎教學]({{< ref "/posts/free-threads-lottery-tool-guide" >}})。
 
 ## 為什麼需要 Threads + IG 跨平台抽獎？
 
@@ -19,7 +22,7 @@ cover = { image = "cover.jpg", alt = "插圖：Threads 與 Instagram 圖示分�
 - **重複工作**：兩邊都辦，就要分別整理名單、各抽一次
 - **公平性疑慮**：分開抽獎容易讓人質疑中獎機率是否一致
 
-Pitchat 的「**脆+ig 跨平台一次抽獎**」功能完美解決這些痛點！
+跨平台抽獎把兩邊的留言放進同一份名單，用同一套條件篩選、一次抽出得獎者。
 
 ## Pitchat 跨平台抽獎功能介紹
 
@@ -34,7 +37,7 @@ Pitchat 的「**脆+ig 跨平台一次抽獎**」功能完美解決這些痛點�
 
 選擇「全平台」後，分別選取你要抽獎的 Threads 串文和 Instagram 貼文，系統會自動合併兩邊的留言池。
 
-> 延伸閱讀：只想抽單一平台？可以參考 [Threads 留言抽獎教學]({{< ref "/posts/free-threads-lottery-tool-guide" >}}) 或 [IG 留言抽獎工具推薦]({{< ref "/posts/instagram-giveaway-tool" >}})；在 YouTube 辦抽獎，可以看 [YouTube 留言抽獎的規則與開獎教學]({{< ref "/posts/youtube-giveaway-tool" >}})；想了解抽獎如何確保公平，請看[透明的抽獎流程]({{< ref "/posts/how-pitchat-makes-lottery-transparent" >}})。
+> 延伸閱讀：在 YouTube 辦抽獎，可以看 [YouTube 留言抽獎的規則與開獎教學]({{< ref "/posts/youtube-giveaway-tool" >}})；想了解抽獎如何確保公平，請看[透明的抽獎流程]({{< ref "/posts/how-pitchat-makes-lottery-transparent" >}})。
 
 ### 抽獎條件 - 智慧篩選
 
@@ -50,13 +53,13 @@ Pitchat 提供多種篩選條件，確保抽獎公平公正：
 
 ### 獎品管理 - 分平台設置
 
-這是 Pitchat 最強大的功能之一！你可以針對不同平台設置專屬獎品：
+你可以針對不同平台設置專屬獎品：
 
 - **全平台獎品**：從 Threads + IG 合併的留言池中抽出
 - **Threads 專屬獎品**：只從 Threads 留言中抽出
 - **Instagram 專屬獎品**：只從 IG 留言中抽出
 
-這個功能非常適合想要「平台限定福利」的活動設計！
+適合想要「平台限定福利」的活動設計。
 
 ## 脆+IG 跨平台抽獎步驟教學
 
@@ -96,18 +99,16 @@ Pitchat 提供多種篩選條件，確保抽獎公平公正：
 
 ## 結語
 
-「**脆+ig 跨平台一次抽獎**」功能讓社群經營者不再需要為了選平台而煩惱。無論你的粉絲在 Threads 還是 Instagram，都能公平參與你的活動。搭配 Pitchat 的智慧篩選和分平台獎品功能，讓你的抽獎活動更專業、更有創意！
-
-現在就來體驗這個強大的跨平台抽獎工具吧！
+「**脆+IG 跨平台抽獎**」讓同時經營兩個平台的人，不用再為了選平台而煩惱。無論粉絲在 Threads 還是 Instagram，都能用同一套規則參加活動，搭配分平台獎品，也能設計平台限定的福利。
 
 [立即使用 Pitchat 跨平台抽獎功能](https://pitchat.co/threads/lottery)
 
-### 更多其他平台抽獎工具推薦
+### 其他平台的抽獎工具
 
-除了「脆+IG」跨平台抽獎外，Pitchat 也提供各平台專屬的抽獎工具，立即使用加速社群互動吧
+如果活動只在單一平台舉辦，也可以使用各平台的抽獎工具：
 
-- [Instagram 留言抽獎](https://pitchat.co/app/instagram?r=blog) - 最簡單好用的 IG 抽獎工具
-- [YouTube 留言抽獎](https://pitchat.co/app/youtube?r=blog) - 創作者必備的 YT 抽獎神器
-- [Facebook 留言抽獎](https://pitchat.co/app/facebook?r=blog) - 粉絲團經營最強後盾
-- [Threads 留言抽獎](https://pitchat.co/app/threads?r=blog) - 脆友互動首選，快速又公平
-- [自訂名單抽獎](https://pitchat.co/app/lucky-draw?r=blog) - 實體活動、尾牙抽獎的最佳夥伴
+- [Instagram 留言抽獎](https://pitchat.co/app/instagram?r=blog)：抽 IG 貼文和 Reels 的留言
+- [YouTube 留言抽獎](https://pitchat.co/app/youtube?r=blog)：抽 YouTube 影片的留言
+- [Facebook 留言抽獎](https://pitchat.co/app/facebook?r=blog)：抽 Facebook 粉專貼文的留言
+- [Threads 留言抽獎](https://pitchat.co/app/threads?r=blog)：抽 Threads 串文的留言
+- [自訂名單抽獎](https://pitchat.co/app/lucky-draw?r=blog)：貼上名單就能抽，適合尾牙或實體活動
