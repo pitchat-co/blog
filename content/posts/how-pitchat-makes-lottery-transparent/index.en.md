@@ -330,4 +330,6 @@ That is the core idea behind giveaways on Pitchat.
 
 Pitchat offers giveaway tools for **[Instagram](https://pitchat.co/app/instagram?r=blog)**, **[Threads](https://pitchat.co/app/threads?r=blog)**, **[Facebook](https://pitchat.co/app/facebook?r=blog)**, **[YouTube](https://pitchat.co/app/youtube?r=blog)** and [other platforms](https://pitchat.co/app/giveaway?r=blog), covering the most popular social networks.
 
+Drawing from a guest or staff list instead of comments? See our [lucky draw ideas for annual dinners]({{< ref "/posts/lucky-draw-ideas" >}}).
+
 Ready to run your next giveaway? Head to [Pitchat](https://pitchat.co/app?r=blog) and make it faster and easier.
